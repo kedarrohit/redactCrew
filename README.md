@@ -2,6 +2,8 @@
 
 Welcome to **redactCrew**—a cutting-edge tool for detecting and redacting Personally Identifiable Information (PII) from your documents and images. This project was built for the 2024 Smart India Hackathon Grande Finale under the Ministry of Electronics and Information Technology of India. 
 
+A big problem I recently solved was making documents safe by automatically removing sensitive information.  Many documents had personal details like names, emails, phone numbers, and IDs that needed to be hidden before sharing.  Finding the right information was difficult because each document had a unique appearance—some were scanned, some were blurry, and some had mixed text formats.  I used OCR to read the document, NER models to locate personal information, and additional checks to prevent errors in order to solve this.  Ultimately, I created a tool that can accurately and safely clean documents, and I even made it available as packages for easy use by others.  Document handling became much safer and more dependable as a result.
+
 The contributors are - 
 
 [Yashwant Balaji](https://github.com/yashwant1810)
